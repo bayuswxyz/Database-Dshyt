@@ -231,9 +231,10 @@ export function CashflowView({
               <input
                 id="cf-amount"
                 type="number"
-                min={100}
-                step={500}
-                placeholder="Contoh: 185000"
+                inputMode="numeric"
+                min={1}
+                step={1}
+                placeholder="Contoh: 160000"
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
                 className="w-full px-3 py-2 text-xs font-mono bg-white border border-[#E2D9CE] rounded-lg text-[#1A1614] focus:outline-none focus:border-[#C2410C]"
